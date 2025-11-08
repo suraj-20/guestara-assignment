@@ -32,5 +32,5 @@ It supports managing **categories**, **subcategories**, and **items**, each with
 
 ### 1. Clone the repository
 ```bash
-git clone 
-cd 
+git clone https://github.com/suraj-20/guestara-assignment.git
+cd guestara-assignment
